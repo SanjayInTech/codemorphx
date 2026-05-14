@@ -1,0 +1,13 @@
+[project]
+name = "codemorphx"
+version = "0.1.0"
+description = "CodeMorphX – cross-language code converter (MVP: Python -> JavaScript)"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+codemorphx = "codemorphx.cli:main"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
